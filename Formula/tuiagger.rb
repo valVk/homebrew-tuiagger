@@ -1,28 +1,28 @@
 class Tuiagger < Formula
   desc "Terminal UI for viewing and interacting with OpenAPI/Swagger documentation"
   homepage "https://github.com/valVK/tuiagger"
-  version "2.5.0"
+  version "2.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/valVK/tuiagger/releases/download/v2.5.0/tuiagger_darwin_arm64.tar.gz"
-      sha256 "cffc160798be7a57c1b423e31ac0d46c6cb1cbe96c98f9f9bbb13a024c1a7029"
+      url "https://github.com/valVK/tuiagger/releases/download/v2.5.1/tuiagger_darwin_arm64.tar.gz"
+      sha256 "8507544d2e34d55b282282afa30de8acefc0fda3a7aea65bb32f06a931eb6be3"
     end
     on_intel do
-      url "https://github.com/valVK/tuiagger/releases/download/v2.5.0/tuiagger_darwin_amd64.tar.gz"
-      sha256 "496a6780ef3d20a9fccd60a40362722c9997f85fcaeca62a3405c01dd69b16f9"
+      url "https://github.com/valVK/tuiagger/releases/download/v2.5.1/tuiagger_darwin_amd64.tar.gz"
+      sha256 "3d13e4581cc71d91c291c61fcc16952ba7932537f37db17b0eea5a78c7489ffd"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/valVK/tuiagger/releases/download/v2.5.0/tuiagger_linux_amd64.tar.gz"
-      sha256 "cc106032bdaddebf53e6e63d404e18c2f6aed287147d603fa29150e58763666e"
+      url "https://github.com/valVK/tuiagger/releases/download/v2.5.1/tuiagger_linux_amd64.tar.gz"
+      sha256 "338f6697918d0fda14540090989a8b56b443f00da7bc7eabed588698a8519f47"
     end
     on_arm do
-      url "https://github.com/valVK/tuiagger/releases/download/v2.5.0/tuiagger_linux_arm64.tar.gz"
-      sha256 "a08fa55797bed0cc88b3ff78477a64b421b4f68c28fa29d5e13935cf5b2a9c88"
+      url "https://github.com/valVK/tuiagger/releases/download/v2.5.1/tuiagger_linux_arm64.tar.gz"
+      sha256 "1ed9ac0e665fabe6316e4f7aedf8546379fcd0f9e3f513d0ce9d960cf1164e1f"
     end
   end
 
